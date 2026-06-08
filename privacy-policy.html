@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - Fruit Merge Puzzle</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        h1 {
+            font-size: 22px;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #222;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            color: #333;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .lang-switch a {
+            margin: 0 10px;
+            color: #0366d6;
+            text-decoration: none;
+        }
+        .lang-switch a.active {
+            font-weight: bold;
+            color: #222;
+        }
+        .lang-section {
+            display: none;
+        }
+        .lang-section.active {
+            display: block;
+        }
+        footer {
+            margin-top: 50px;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-switch a').forEach(el => el.classList.remove('active'));
+            document.getElementById(lang).classList.add('active');
+            document.querySelector(`.lang-switch a[data-lang="${lang}"]`).classList.add('active');
+        }
+    </script>
+</head>
+<body>
+    <div class="lang-switch">
+        <a href="javascript:void(0)" data-lang="zh" onclick="switchLang('zh')" class="active">中文</a>
+        <a href="javascript:void(0)" data-lang="en" onclick="switchLang('en')">English</a>
+    </div>
+
+    <!-- 中文版本 -->
+    <div id="zh" class="lang-section active">
+        <h1>隐私政策</h1>
+
+        <h2>1. 适用范围</h2>
+        <p>本隐私政策适用于由 PureLifeLab 开发的《水果合并消除》（Fruit Merge Puzzle）移动应用。</p>
+
+        <h2>2. 数据收集说明</h2>
+        <p>本应用为纯离线单机游戏，我们<strong>不会收集、存储、上传或分享任何可识别用户身份的个人信息</strong>。</p>
+
+        <h2>3. 本地数据存储</h2>
+        <p>仅游戏分数、音效设置等非隐私数据会保存在您的设备本地，这些数据不会被传输到任何服务器或第三方平台。</p>
+
+        <h2>4. 第三方广告服务</h2>
+        <p>本应用内展示的广告由第三方广告平台提供，您可在设备系统设置中自主开启或关闭应用追踪权限。</p>
+
+        <h2>5. 联系我们</h2>
+        <p>如您对本隐私政策有任何疑问，可通过开发者主页联系我们。</p>
+
+        <p style="margin-top:40px; font-size:14px; color:#666;">更新日期：2026年</p>
+    </div>
+
+    <!-- English Version -->
+    <div id="en" class="lang-section">
+        <h1>Privacy Policy</h1>
+
+        <h2>1. Scope of Application</h2>
+        <p>This Privacy Policy applies to the "Fruit Merge Puzzle" mobile application developed by PureLifeLab.</p>
+
+        <h2>2. Data Collection Statement</h2>
+        <p>This app is a fully offline single-player game. We <strong>do not collect, store, upload or share any personally identifiable information</strong> from users.</p>
+
+        <h2>3. Local Data Storage</h2>
+        <p>Only non-private data such as game scores and app settings are saved locally on your device. These data will never be transmitted to any server or third-party platform.</p>
+
+        <h2>4. Third-Party Advertising Services</h2>
+        <p>Advertisements displayed in this app are provided by third-party ad platforms. You may enable or disable app tracking permission in your device system settings.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, you may contact us via our developer homepage.</p>
+
+        <p style="margin-top:40px; font-size:14px; color:#666;">Last Updated: 2026</p>
+    </div>
+
+    <footer>
+        © 2026 PureLifeLab. All Rights Reserved.
+    </footer>
+</body>
+</html>
